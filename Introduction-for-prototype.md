@@ -1,7 +1,7 @@
 Team-5
 
 Key idea: 
-To protect children from inappropriate content. With this app parents can monitor and control administer the websites and apps they use. The app also uses the AI to control content that children are not allowed to see. Parents can also use the app to control children screentime. The more time children spent time online then they have more risk to see unappropriate material.
+To protect children from inappropriate content. With this app parents can monitor and control administer the websites and apps they use. The app also uses the AI to control content that children are not allowed to see. Parents can also use the app to control children screentime - the more time children spend online, the more inappropriate content they face.
 
 Screenshots:
 <img width="845" alt="Näyttökuva 2024-11-26 kello 18 28 41" src="https://github.com/user-attachments/assets/33d472ea-67df-4b95-b134-bfde1cb29e80">
