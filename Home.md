@@ -14,3 +14,4 @@ Screenshot:
 
 
 Link to prototype
+https://www.figma.com/design/YojuEBSNiz8knVZ7NlOILD/app?node-id=0-1&node-type=canvas&t=Mky1urw85KAaiyER-0 
