@@ -17,6 +17,7 @@ Not all parents in this region will adopt parental control apps. We assume that 
 15.30 million X € 50= € 765 million
 
 4.	Serviceable obtainable market SOM
+<img width="780" alt="Näyttökuva 2024-11-28 kello 12 12 41" src="https://github.com/user-attachments/assets/0aeb792f-541b-4431-92a7-d3d178b6466b">
 
 Assumption 1: Your potential market share
 Let’s say SafeTrack captures 10% of the SAM (a realistic initial estimate depending on competition and marketing efforts).
@@ -24,3 +25,5 @@ SOM= 15 million x 10% = 1.53 million children
 Revenue from SOM:
 At €50 per annual subscription:
 Revenue from SOM: 15.3 million x 50 EUR= 76.5 million 
+
+<img width="966" alt="Näyttökuva 2024-11-28 kello 12 53 41" src="https://github.com/user-attachments/assets/ce1f00fe-2637-4dba-8d85-9b1d9f47ad0c">
