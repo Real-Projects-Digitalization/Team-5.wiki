@@ -1,11 +1,11 @@
 SPRINT 2
 
-**Testing the Prototype: **
+**Testing the Prototype:**
 
 We tested this prototype with 8 people. These were parents of 7-14 years old children. They tested the first version of our prototype. 
 
 
-**Summary of Feedback from the parents: **
+**Summary of Feedback from the parents:**
 
 The app felt quite messy and I would appreciate a more coherent design. The colors were a bit all over the place so it would be better if the colors were more alike. 
 The app was easy to use, but navigating could be made better by including a navigation tab on the bottom of the screen. It was kind of annoying to go back to the start page everytime. 
