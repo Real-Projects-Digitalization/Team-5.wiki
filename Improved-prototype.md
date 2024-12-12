@@ -16,3 +16,14 @@ We were happy to learn that an app like this was being made.  We liked how the s
 For Sprint 2 we will improve the structure of the pages and the color scheme. 
 We cleared up the pages so they didn’t felt as cluttered and we gonna add some navigation tab. 
 We decided to add educational videos that the parents could watch to gain information on what to talk about with their children. 
+
+**Key ideas 2.0:**
+
+Our prototype, SafeTrack, is an app where parents can control their children's social media, including the content of the apps, websites and also children's screentime. App also offers some educational videos that customers can access only in the app. 
+
+
+**Screenshots:**
+
+
+
+**Link to improved prototype:**
