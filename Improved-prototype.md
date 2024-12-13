@@ -2,7 +2,7 @@ SPRINT 2
 
 **Testing the Prototype:**
 
-We tested this prototype with 8 people. These were parents of 7-14 years old children. They tested the first version of our prototype. 
+We tested this prototype with 8 people. These were parents of 5-14 years old children. They tested the first version of our prototype. 
 
 
 **Summary of Feedback from the parents:**
