@@ -24,6 +24,11 @@ Our prototype, SafeTrack, is an app where parents can control their children's s
 
 **Screenshots:**
 
+<img width="901" alt="image" src="https://github.com/user-attachments/assets/f317695e-7345-4311-9054-1d8c249e90dc" />
+
+<img width="718" alt="image" src="https://github.com/user-attachments/assets/38f78e18-e330-4825-b8c4-55ca4b44b743" />
 
 
 **Link to improved prototype:**
+
+https://www.figma.com/design/YojuEBSNiz8knVZ7NlOILD/app?node-id=0-1&p=f&t=beE0lTYyOtYETlx8-0 
