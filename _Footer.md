@@ -1,15 +1,16 @@
 # GROUP 5
 
 
-- Our team
-- THE PROBLEM AND SOLUTION
 
-- **PROTOTYPE**
+ **THE PROBLEM AND SOLUTION**
+
+ **PROTOTYPE**
     * Introduction For Prototype
     * How To Run The Prototype
-    * Sprint 1
-    * Sprint 2
+    * Sprint 1 (First version of prototype)
+    * Sprint 2 (Improved version of prototype)
 
-- 
-- Business Case Assignment
-- Improved prototype
+**BUSINESS MODEL CANVAS**
+
+
+
