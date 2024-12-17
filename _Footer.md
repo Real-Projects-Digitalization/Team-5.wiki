@@ -10,7 +10,7 @@
 - Sprint 1 (First version of prototype)
 - Sprint 2 (Improved version of prototype)
 
-3. **BUSINESS MODEL CANVAS**
+3. **TIM SAM SOM AND BUSINESS MODEL CANVAS**
 
 
 
