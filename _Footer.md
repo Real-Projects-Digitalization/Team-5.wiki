@@ -6,9 +6,9 @@
 
 **PROTOTYPE**
 
-**Sprint 1 (First version of prototype)**
+**SPRINT 1 (First version of prototype)**
 
-**Sprint 2 (Improved version of prototype)**
+**SPRINT 2 (Improved version of prototype)**
 
 **TAM SAM SOM AND BUSINESS MODEL CANVAS**
 
