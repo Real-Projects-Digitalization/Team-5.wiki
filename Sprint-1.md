@@ -9,7 +9,7 @@ Screenshots:
 <img width="606" alt="Näyttökuva 2024-11-26 kello 19 22 07" src="https://github.com/user-attachments/assets/26c78e84-17a7-4b03-b755-6bce8954929a">
 
 
-Lint to our Figma page:
+Link to our Figma page:
 https://www.figma.com/design/YojuEBSNiz8knVZ7NlOILD/app?node-id=0-1&node-type=canvas&t=Mky1urw85KAaiyER-0
 
 
