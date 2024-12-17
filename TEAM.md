@@ -4,4 +4,5 @@
 
 * # Team canvas 
 
-![image](https://github.com/user-attachments/assets/216a4e88-f3dc-4b00-a244-50feb06faf93)
+![image](https://github.com/user-attachments/assets/fb433984-4acf-4d38-8c13-32c30fbdb1c3)
+
