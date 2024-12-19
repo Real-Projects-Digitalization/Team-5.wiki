@@ -1,10 +1,10 @@
 * # Who are we? 
 
-Kaiwen Derde / Manager
-Anna Kaitola / Analyst
-Leevi Oksanen / Communicator
-Joran Fabry / Creative
-Vilma Kopone / Tech
+- Kaiwen Derde / Manager
+- Anna Kaitola / Analyst
+- Leevi Oksanen / Communicator
+- Joran Fabry / Creative
+- Vilma Koponen / Tech
 
 * # Team canvas 
 
