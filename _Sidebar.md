@@ -30,6 +30,9 @@
  # 4. CREATE
 <img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 51" src="https://github.com/user-attachments/assets/67c04388-8ff0-4067-b668-57c43f24084a" />
 
+
+- **[Solution](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Solution)**
+
 - **[Tam Sam Som and Business Model Canvas](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Tam-Sam-Som-and-Business-Model-Canvas)**
 
 - **[Sprint 1](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Sprint-1)**
