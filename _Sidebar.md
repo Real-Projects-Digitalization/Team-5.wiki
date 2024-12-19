@@ -13,7 +13,7 @@
 
 - **[5 X Why?](https://github.com/Real-Projects-Digitalization/Team-5/wiki/5-X-Why%3F)**
 
-- ** Frist Version Of Interview
+- ** Frist Version of Interview**
 
 
  # 3. TRANSFORM
