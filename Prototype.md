@@ -1,3 +1,3 @@
 * # Introduction and How to Run the Prototype
 
-* # Link to Prototype
+* # Link to Improved Prototype
