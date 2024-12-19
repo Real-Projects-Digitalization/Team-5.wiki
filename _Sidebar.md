@@ -15,6 +15,10 @@
 
 - **[Systems Map](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Systems-Map)**
 
+ # 3. TRANSFORM
+<img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 42" src="https://github.com/user-attachments/assets/9ead6093-ae3c-4f70-83ad-37c0eafd2708" />
+
+-**
 
 
 
