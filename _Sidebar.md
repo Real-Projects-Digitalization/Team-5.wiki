@@ -7,11 +7,11 @@
 - **Team Canvas**
 
  # 3. DISCOVER AND EXPLORE
-<img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 35" src="https://github.com/user-attachments/assets/10482946-cd31-43e3-b305-05ffe2d22484" />
+<img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 35" src="https://github.com/user-attachments/assets/9e4cdd9a-c9ec-4a15-b363-80de6085fa5d" />
 
-- **https://github.com/Real-Projects-Digitalization/Team-5/wiki/Problem**
+- **[Problem](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Problem)**
 
-- **https://github.com/Real-Projects-Digitalization/Team-5/wiki/5-X-Why%3F**
+- **[5 X Why?](https://github.com/Real-Projects-Digitalization/Team-5/wiki/5-X-Why%3F)**
 
 
 
