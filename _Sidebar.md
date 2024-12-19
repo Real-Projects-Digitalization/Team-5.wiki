@@ -20,7 +20,7 @@
 
 -**[Value Proposition Canvas](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Value-Proposition-Canvas)**
 
--**
+-**[How Might We?](https://github.com/Real-Projects-Digitalization/Team-5/wiki/How-Might-We%3F)**
 
 
 
