@@ -4,4 +4,6 @@ https://www.canva.com/design/DAGXGjouy0Q/LxJ-GeAF11Zo9XxhNbyZ-g/edit?utm_content
 
 Link to our prototype:
 
+https://www.figma.com/design/YojuEBSNiz8knVZ7NlOILD/app?node-id=0-1&p=f&t=dJ6tFSNIx0f0sEKv-0
+
 
