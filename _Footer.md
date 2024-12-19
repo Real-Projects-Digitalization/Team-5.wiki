@@ -2,7 +2,9 @@
 
 
 
-**THE PROBLEM AND SOLUTION**
+**PROBLEM**
+
+**SOLUTION**
 
 **PROTOTYPE**
 
