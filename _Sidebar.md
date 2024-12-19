@@ -4,7 +4,7 @@
 <img width="149" alt="image" src="https://github.com/user-attachments/assets/b893e57c-60b8-4335-8a2b-78557d72257a" />
 
 - **Our [Team](https://github.com/Real-Projects-Digitalization/Team-5/wiki/TEAM)**
-- **Team Canvas**
+     - Team Canvas
 
  # 2. DISCOVER AND EXPLORE
 <img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 35" src="https://github.com/user-attachments/assets/9e4cdd9a-c9ec-4a15-b363-80de6085fa5d" />
@@ -13,7 +13,7 @@
 
 - **[5 X Why?](https://github.com/Real-Projects-Digitalization/Team-5/wiki/5-X-Why%3F)**
 
-- **[First Version of Interviews](https://github.com/Real-Projects-Digitalization/Team-5/wiki/First-Version-of-Interview)**
+- **[First Version of Interviews](https://github.com/Real-Projects-Digitalization/Team-5/wiki/First-Version-of-Interviews)**
 
 
  # 3. TRANSFORM
