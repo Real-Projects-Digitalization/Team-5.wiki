@@ -16,6 +16,8 @@
 
 **5 X WHY?**
 
+**VALUE PROPOSITION CANVAS
+
 **HOW MIGHT WE?**
 
 **TEAM**
