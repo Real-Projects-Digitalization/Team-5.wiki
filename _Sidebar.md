@@ -32,9 +32,12 @@
 - **[Tam Sam Som and Business Model Canvas](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Tam-Sam-Som-and-Business-Model-Canvas)**
 
 - **[Sprint 1](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Sprint-1)**
-     - Key idea for first version of prototype
-     - Photos of prototype
+     - Key Idea for First Version of Prototype
+     - Photos of Prototype
 
-
-
+- **[Sprint 2](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Sprint-2)**
+     - Testing the Prototype
+     - Summary of Feedback From The Parents
+     - Improved Version
+     - Photos of Improved Prototype
 
