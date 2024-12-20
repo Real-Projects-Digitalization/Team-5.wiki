@@ -52,6 +52,6 @@
 
 - **[Prototype](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Prototype)**
      - How To Run The Prototype
-     - Link To Prototype
+     - Link To Improved Prototype
 
 - **Link to presentation**
