@@ -50,6 +50,6 @@
 <img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 57" src="https://github.com/user-attachments/assets/70e8adce-b34e-4b2e-ac78-1417eba01f01" />
 
 
-- ** Prototype How to Run**
+- ** [How Run The Prototype](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Prototype)**
 
 - **Link to presentation**
