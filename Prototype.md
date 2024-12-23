@@ -1,6 +1,8 @@
 * # Introduction and How to Run the Prototype
 Our prototype was made to visualise our idea for the target audience. The first prototype was kind of rough around the edges and just did the bare minimum. But we listened to the feedback that we got on the prototype and made it our main goal to make the app better and actually implement desired functions. 
 
+You can try the prototype yourself following the link below. The app is mostly interactive, the videos won't work as there are no actual videos. Also the settings page won't actually do anything. You can easily navigate through the app using the bottom menu and/or the main menu. We also made the app much more visually pleasing. 
+
 
 * # Link to Improved Prototype
 https://www.figma.com/proto/YojuEBSNiz8knVZ7NlOILD/app?node-id=228-145
