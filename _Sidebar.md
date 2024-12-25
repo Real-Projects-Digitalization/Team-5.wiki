@@ -59,6 +59,7 @@
 - **[Prototype](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Prototype)**
      - How To Run The Prototype
      - Link To Improved Prototype
+     - Features of The App
 
 - **[Why SafeTrack](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Why-SafeTrack)**
 
