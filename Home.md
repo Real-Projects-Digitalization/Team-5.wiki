@@ -1,1 +1,1 @@
-Welcome to the Team-5 wiki!
+Team-5
