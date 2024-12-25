@@ -26,6 +26,7 @@
 
 - **[Systems Map](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Systems-Map)**
 
+- **[Summary of Collected Data](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Summary-of-Collected-Data)**
 
  # 4. CREATE
 <img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 51" src="https://github.com/user-attachments/assets/67c04388-8ff0-4067-b668-57c43f24084a" />
