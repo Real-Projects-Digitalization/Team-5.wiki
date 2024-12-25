@@ -7,7 +7,7 @@
 - **Our [Team](https://github.com/Real-Projects-Digitalization/Team-5/wiki/TEAM)**
      - Team Canvas
 
-- **
+- **[About Us](https://github.com/Real-Projects-Digitalization/Team-5/wiki/About-Us)**
 
  # 2. DISCOVER AND EXPLORE
 <img width="149" alt="Näyttökuva 2024-12-19 kello 19 47 35" src="https://github.com/user-attachments/assets/9e4cdd9a-c9ec-4a15-b363-80de6085fa5d" />
