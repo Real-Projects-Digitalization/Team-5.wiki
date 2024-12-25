@@ -16,7 +16,7 @@
 
 - **[5 X Why?](https://github.com/Real-Projects-Digitalization/Team-5/wiki/5-X-Why%3F)**
 
-- **[First Version of Interviews](https://github.com/Real-Projects-Digitalization/Team-5/wiki/First-Version-of-Interviews)**
+- **[First Version of Interviews Questions](https://github.com/Real-Projects-Digitalization/Team-5/wiki/First-Version-of-Interviews)**
 
 - **[Summary of The First Interviews](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Summary-of-The-First-Interviews)**
 
