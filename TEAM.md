@@ -1,6 +1,6 @@
 * # Who are we? 
 
-Group 5
+SCE - Team 5
 - Kaiwen Derde / Manager
 - Anna Kaitola / Analyst
 - Leevi Oksanen / Communicator
