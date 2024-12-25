@@ -1,1 +1,3 @@
-m
+**Our Solution**
+
+We developed an app called SafeTrack that will help parents monitor their child’s behaviour online with the aim of protecting them of dangers on the internet and not as a way to control the child. SafeTrack allows the parent to monitor their screen time. This will show them how long the kid spends time on an app and will rank them from most screen time to least. It will also allow the parents to use activity tracking to know what the child has been doing as well as the ability to block websites, apps and certain content. Lastly, we will also make videos which we will publish in our app where we give tips to parents how they can protect their kids online as well as giving them tips on other activities they can do with the kid so they wouldn’t be on their phone.
