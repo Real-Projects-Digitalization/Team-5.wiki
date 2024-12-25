@@ -1,5 +1,5 @@
 # WELCOME TO THE SAFETRACK WIKIPAGE!
-**[Home](https://github.com/Real-Projects-Digitalization/Team-5/wiki)**
+- **[Home](https://github.com/Real-Projects-Digitalization/Team-5/wiki)**
 
 # 1. START THE PROJECT
 <img width="149" alt="image" src="https://github.com/user-attachments/assets/b893e57c-60b8-4335-8a2b-78557d72257a" />
@@ -38,6 +38,8 @@
 - **[Sprint 1](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Sprint-1)**
      - Key Idea for First Version of Prototype
      - Photos of Prototype
+
+- **[Press Release](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Press-Release)**
 
 - **[Sprint 2](https://github.com/Real-Projects-Digitalization/Team-5/wiki/Sprint-2)**
      - Testing the Prototype
