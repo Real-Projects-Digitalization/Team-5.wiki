@@ -4,5 +4,15 @@ Our prototype was made to visualise our idea for a small test group. The first p
 You can try the prototype yourself following the link below. The app is mostly interactive, unfortunately the videos won't work as there are no actual videos. Also the settings page won't actually do anything. You can easily navigate through the app using the bottom menu and/or the main menu. We also made the app much more visually pleasing. 
 
 
+* # Features of The App
+
+Our app includes the following key features:
+
+Educational Videos: Expert-backed content to help parents understand and teach online safety.
+Content Filtering: Ensures children are exposed only to age-appropriate material.
+Screen-Time Control: Tools to set limits and promote balanced digital use.
+Activity Tracking: Provides insights into children’s online behaviors.
+
 * # Link to Improved Prototype
 https://www.figma.com/proto/YojuEBSNiz8knVZ7NlOILD/app?node-id=228-145
+
